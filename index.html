@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadillac — The Standard of the World</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-content">
+            <a href="#home" class="logo">
+                <span class="logo-icon">✦</span>
+                <span class="logo-text">CADILLAC</span>
+            </a>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Bosh sahifa</a>
+                <a href="#modellar" class="nav-link">Modellar</a>
+                <a href="#texnologiya" class="nav-link">Texnologiya</a>
+                <a href="#dizayn" class="nav-link">Dizayn</a>
+                <a href="#aksessuarlar" class="nav-link">Aksessuarlar</a>
+                <a href="#yangiliklar" class="nav-link">Yangiliklar</a>
+                <a href="#kontakt" class="nav-link">Kontakt</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="search-btn" id="searchBtn"><i class="fas fa-search"></i></button>
+                <a href="#testdrive" class="btn btn-gold">Test-drive</a>
+                <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Qidirish...">
+            <button id="closeSearch"><i class="fas fa-times"></i></button>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e282?w=1920&h=1080&fit=crop" alt="Cadillac">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-subtitle">THE STANDARD OF THE WORLD</p>
+            <h1 class="hero-title">Hashamatning<br>yangi standarti</h1>
+            <p class="hero-desc">Cadillac — innovatsiya, kuch va nafislik uyg‘unligi. Har bir model o‘ziga xos tajriba va‘da qiladi.</p>
+            <div class="hero-buttons">
+                <a href="#modellar" class="btn btn-gold">Modellarni ko‘rish</a>
+                <a href="#testdrive" class="btn btn-outline">Test-drive yozilish</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- Models -->
+    <section class="models" id="modellar">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">MODELLAR</span>
+                <h2 class="section-title">Cadillac oilasi</h2>
+                <p class="section-desc">Har bir model — o‘ziga xos xarakter va imkoniyatlar</p>
+            </div>
+
+            <div class="models-filter">
+                <button class="filter-btn active" data-filter="all">Barchasi</button>
+                <button class="filter-btn" data-filter="suv">SUV</button>
+                <button class="filter-btn" data-filter="sedan">Sedan</button>
+                <button class="filter-btn" data-filter="electric">Elektr</button>
+            </div>
+
+            <div class="models-grid" id="modelsGrid">
+                <!-- Models loaded by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology -->
+    <section class="technology" id="texnologiya">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">TEXNOLOGIYA</span>
+                <h2 class="section-title">Innovatsiya markazida</h2>
+            </div>
+
+            <div class="tech-grid">
+                <div class="tech-card large">
+                    <div class="tech-img">
+                        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800&h=500&fit=crop" alt="Super Cruise">
+                    </div>
+                    <div class="tech-content">
+                        <h3>Super Cruise</h3>
+                        <p>Qo‘llarsiz haydash tizimi. AQSh va Kanadadagi 1 million kilometrdan ortiq yo‘llarda ishlaydi. Xavfsizlik va qulaylikning yangi darajasi.</p>
+                    </div>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fas fa-bolt"></i></div>
+                    <h3>AK2 Platforma</h3>
+                    <p>Yangi avlod arxitekturasi. Yuqori samaradorlik va mukammal boshqaruv.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fas fa-charging-station"></i></div>
+                    <h3>Elektrifikatsiya</h3>
+                    <p>LYRIQ va kelajakdagi elektr modellari. Nol emissiya, maksimal quvvat.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Xavfsizlik</h3>
+                    <p>33 ta ilg‘or xavfsizlik tizimi. Siz va yaqinlaringiz himoyada.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fas fa-tablet-alt"></i></div>
+                    <h3>Interyer texnologiyasi</h3>
+                    <p>33 dyuymli LED displey, OLED ekranlar va sun’iy intellekt yordamchisi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design -->
+    <section class="design" id="dizayn">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">DIZAYN</span>
+                <h2 class="section-title">Hashamat va nafislik</h2>
+                <p class="section-desc">Har bir detal mukammallik uchun yaratilgan</p>
+            </div>
+
+            <div class="design-showcase">
+                <div class="design-main">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=900&h=600&fit=crop" alt="Cadillac Interior">
+                    <div class="design-caption">
+                        <h3>Premium interyer</h3>
+                        <p>Tabiiy teri, yog‘och va metall uyg‘unligi</p>
+                    </div>
+                </div>
+                <div class="design-side">
+                    <div class="design-item">
+                        <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=400&h=280&fit=crop" alt="Material">
+                        <div class="design-item-info">
+                            <h4>Materiallar</h4>
+                            <p>Nappa teri, ochiq g‘ovakli yog‘och, alyuminiy</p>
+                        </div>
+                    </div>
+                    <div class="design-item">
+                        <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=400&h=280&fit=crop" alt="Exterior">
+                        <div class="design-item-info">
+                            <h4>Eksterier</h4>
+                            <p>Aggressiv, ammo nafis dizayn tili</p>
+                        </div>
+                    </div>
+                    <div class="design-item">
+                        <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=400&h=280&fit=crop" alt="Customization">
+                        <div class="design-item-info">
+                            <h4>Shaxsiylashtirish</h4>
+                            <p>Rang, material va aksessuarlarni o‘zingiz tanlang</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accessories -->
+    <section class="accessories" id="aksessuarlar">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">AKSESSUARLAR</span>
+                <h2 class="section-title">Premium to‘plamlar</h2>
+            </div>
+
+            <div class="acc-grid">
+                <div class="acc-card">
+                    <div class="acc-img">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop" alt="Wheel">
+                    </div>
+                    <h3>22" Premium Disklar</h3>
+                    <p>Sport va hashamat uyg‘unligi</p>
+                    <span class="acc-price">So‘rov bo‘yicha</span>
+                </div>
+                <div class="acc-card">
+                    <div class="acc-img">
+                        <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&h=300&fit=crop" alt="Interior">
+                    </div>
+                    <h3>Nappa Teri Paketi</h3>
+                    <p>To‘liq teri salon va rul</p>
+                    <span class="acc-price">So‘rov bo‘yicha</span>
+                </div>
+                <div class="acc-card">
+                    <div class="acc-img">
+                        <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e282?w=400&h=300&fit=crop" alt="Package">
+                    </div>
+                    <h3>Sport Paketi</h3>
+                    <p>Performance va tashqi aksentlar</p>
+                    <span class="acc-price">So‘rov bo‘yicha</span>
+                </div>
+                <div class="acc-card">
+                    <div class="acc-img">
+                        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=400&h=300&fit=crop" alt="Tech">
+                    </div>
+                    <h3>Texnologiya Paketi</h3>
+                    <p>Super Cruise + premium audio</p>
+                    <span class="acc-price">So‘rov bo‘yicha</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News -->
+    <section class="news" id="yangiliklar">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">YANGILIKLAR</span>
+                <h2 class="section-title">So‘nggi xabarlar</h2>
+            </div>
+            <div class="news-grid">
+                <article class="news-card">
+                    <div class="news-img">
+                        <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e282?w=500&h=300&fit=crop" alt="News">
+                    </div>
+                    <div class="news-content">
+                        <span class="news-date">15 Noyabr 2026</span>
+                        <h3>Yangi Escalade V — eng kuchli SUV</h3>
+                        <p>682 ot kuchiga ega yangi Escalade V rasmiy taqdim etildi.</p>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-img">
+                        <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=500&h=300&fit=crop" alt="News">
+                    </div>
+                    <div class="news-content">
+                        <span class="news-date">02 Noyabr 2026</span>
+                        <h3>LYRIQ — elektr hashamatning yangi davri</h3>
+                        <p>500 km dan ortiq masofa va 0-100 km/soat 3.5 soniyada.</p>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-img">
+                        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500&h=300&fit=crop" alt="News">
+                    </div>
+                    <div class="news-content">
+                        <span class="news-date">20 Oktabr 2026</span>
+                        <h3>Super Cruise endi yanada aqlli</h3>
+                        <p>Yangilangan sun’iy intellekt yordamchisi va avtomatik yo‘l o‘zgartirish.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Test Drive -->
+    <section class="testdrive" id="testdrive">
+        <div class="container">
+            <div class="testdrive-content">
+                <div class="testdrive-text">
+                    <span class="section-tag">TEST-DRIVE</span>
+                    <h2>O‘zingiz his eting</h2>
+                    <p>Cadillac ni haydab ko‘ring. Professional mutaxassislarimiz sizga eng mos modelni tanlashda yordam beradi.</p>
+                    <ul class="testdrive-features">
+                        <li><i class="fas fa-check"></i> Bepul test-drive</li>
+                        <li><i class="fas fa-check"></i> Professional maslahat</li>
+                        <li><i class="fas fa-check"></i> Moslashuvchan jadval</li>
+                    </ul>
+                </div>
+                <form class="testdrive-form" id="testDriveForm">
+                    <h3>Buyurtma qoldiring</h3>
+                    <div class="form-group">
+                        <input type="text" placeholder="Ismingiz" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Telefon raqamingiz" required>
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="" disabled selected>Modelni tanlang</option>
+                            <option value="escalade">Escalade</option>
+                            <option value="ct5">CT5</option>
+                            <option value="ct4">CT4</option>
+                            <option value="lyriq">LYRIQ</option>
+                            <option value="xt6">XT6</option>
+                            <option value="xt5">XT5</option>
+                            <option value="xt4">XT4</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <input type="date" required>
+                    </div>
+                    <button type="submit" class="btn btn-gold full">Yuborish</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="kontakt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">KONTAKT</span>
+                <h2 class="section-title">Biz bilan bog‘laning</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Manzil</h4>
+                            <p>Toshkent sh., Yunusobod tumani,<br>Amir Temur shoh ko‘chasi 108</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefon</h4>
+                            <p>+998 71 200 88 88</p>
+                            <p>+998 90 999 88 88</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@cadillac.uz</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Ish vaqti</h4>
+                            <p>Du - Sha: 09:00 — 20:00</p>
+                            <p>Yakshanba: 10:00 — 18:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map"></i>
+                        <p>Cadillac Showroom Toshkent</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <span class="logo-icon">✦</span>
+                        <span class="logo-text">CADILLAC</span>
+                    </a>
+                    <p>The Standard of the World. Hashamat, innovatsiya va ishonchlilikning ramzi.</p>
+                    <div class="socials">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Modellar</h4>
+                    <a href="#modellar">Escalade</a>
+                    <a href="#modellar">CT5 / CT4</a>
+                    <a href="#modellar">LYRIQ</a>
+                    <a href="#modellar">XT Seriyasi</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Kompaniya</h4>
+                    <a href="#texnologiya">Texnologiya</a>
+                    <a href="#dizayn">Dizayn</a>
+                    <a href="#yangiliklar">Yangiliklar</a>
+                    <a href="#kontakt">Kontakt</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Xizmatlar</h4>
+                    <a href="#testdrive">Test-drive</a>
+                    <a href="#">Servis</a>
+                    <a href="#">Moliya</a>
+                    <a href="#">Aksessuarlar</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cadillac Uzbekistan. Barcha huquqlar himoyalangan.</p>
+                <div class="footer-legal">
+                    <a href="#">Maxfiylik siyosati</a>
+                    <a href="#">Foydalanish shartlari</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Model Modal -->
+    <div class="modal" id="modelModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
